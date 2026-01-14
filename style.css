@@ -1,0 +1,84 @@
+body {
+    font-family: "Orbitron", "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, #020617, #000000);
+    color: #e5e7eb;
+}
+
+/* GLASS CARD */
+.glass-card {
+    width: 420px;
+    margin: 90px auto;
+    padding: 35px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    box-shadow: 0 0 40px rgba(56,189,248,0.2);
+    border: 1px solid rgba(56,189,248,0.3);
+    text-align: center;
+}
+
+.glass-card h2 {
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+    color: #38bdf8;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    background: transparent;
+    border: 1px solid #38bdf8;
+    color: #fff;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px;
+    width: 100%;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    border: none;
+    color: #020617;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* BIODATA */
+.foto-mahasiswa {
+    width: 110px;
+    height: 140px;
+    object-fit: cover;
+    border: 3px solid #38bdf8;
+    margin: 15px auto;
+}
+
+.info span {
+    color: #38bdf8;
+}
+
+/* MATERI */
+.tech-box {
+    width: 85%;
+    margin: 50px auto;
+    padding: 50px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(56,189,248,0.3);
+    box-shadow: 0 0 60px rgba(56,189,248,0.15);
+}
+
+.tech-box h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #38bdf8;
+}
+
+.tech-box h2 {
+    margin-top: 30px;
+    color: #7dd3fc;
+}
+
+.identitas {
+    border-left: 4px solid #38bdf8;
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
